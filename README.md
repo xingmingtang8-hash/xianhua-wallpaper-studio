@@ -43,9 +43,9 @@ xianhua-wallpaper-studio/
 
 ## 安装
 
-**豆包工作（推荐）**：在技能市场 / 插件页搜索「显化壁纸工厂」安装，直接在对话里说「我想做一套显化壁纸卖」即可触发。
+**豆包工作**：已作为插件「显化壁纸工厂」发布到作者本人账号（输入框下方「技能·插件」→「插件」中选用）；商店（技能市场）草稿已提交平台，待开发者资质认证通过后对外上架。
 
-**其他支持 `SKILL.md` 的宿主**：把整个 `xianhua-wallpaper-studio/` 目录放进宿主的技能目录，例如
+**其他支持 `SKILL.md` 的宿主**：把整个目录放进宿主的技能目录，例如
 
 - 豆包工作本机：`<User Data>/.doubao/agent_mode/workspace/.user_skills/xianhua-wallpaper-studio/`
 - Claude / 其他 Agent：对应 `skills/xianhua-wallpaper-studio/` 目录
@@ -74,6 +74,10 @@ python scripts/make_delivery_pack.py --src "./月下折桂" --src "./offer到手
 ![手机锁屏样机](https://aka.doubaocdn.com/s/tjJkLIwcQj)
 ![三件套样机](https://aka.doubaocdn.com/s/l8e0HaFCk8)
 ![折叠屏双机样机](https://aka.doubaocdn.com/s/ODedIgnTC1)
+
+## 实测记录
+
+三个真实 SKU（单主题 ×2 + 双主题套装 ×1）已跑通「出图 → 上架 → 打包 → 加密网盘分享 → 未登录访客下载」全链路，10 项评测结果见 [`EVALUATION.md`](./EVALUATION.md)。
 
 ## 合规红线
 
